@@ -12,7 +12,7 @@ A Giant Swarm App for security-profiles-operator, managing Seccomp, AppArmor, an
 
 | Repository | Name | Version |
 |------------|------|---------|
-|  | security-profiles-operator | 1.1.2 |
+|  | security-profiles-operator | 1.1.3 |
 
 ## Values
 
