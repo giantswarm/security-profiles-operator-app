@@ -9,13 +9,13 @@ kyvernoPolicyExceptions:
 
 # @schema skipProperties: true
 # @schema additionalProperties: true
-# -- Values passed through to the upstream chart. For available options, see the [upstream values.yaml](https://github.com/kubernetes-sigs/security-profiles-operator/blob/v1.1.2/deploy/helm/values.yaml).
+# -- Values passed through to the upstream chart. For available options, see the [upstream values.yaml](https://github.com/kubernetes-sigs/security-profiles-operator/blob/v1.1.3/deploy/helm/values.yaml).
 # @default -- See [values.yaml](./values.yaml#L17)
 security-profiles-operator:
   spoImage:
     registry: gsoci.azurecr.io
     repository: giantswarm/security-profiles-operator
-    tag: v1.1.2
+    tag: v1.1.3
 
   selinuxdImage:
     default:

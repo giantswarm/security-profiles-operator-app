@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bump version to v1.1.2 for release...
-      sha: 62d0e5b818e461e1c9772f4938501699be5d3cb6
+      commitTitle: Bump version to v1.1.3 for release...
+      sha: 524bb9cc73fa40c841b6436d745d5933168b92eb
       tags:
-      - v1.1.2
+      - v1.1.3
     path: .
   path: helm/security-profiles-operator/charts/security-profiles-operator
 - contents:

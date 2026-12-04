@@ -1,6 +1,6 @@
 dependencies:
 - name: security-profiles-operator
   repository: ""
-  version: 1.1.2
-digest: sha256:08723071273942bb40a771ed7ce6bf4917d377e5dae036a402966136eadc5d69
-generated: "2026-11-03T16:56:49.749795286Z"
+  version: 1.1.3
+digest: sha256:899f7750b02d3d917354773aafc9594de16e2b93f557ee7d701e8c0047e98f13
+generated: "2026-12-03T22:17:48.211702123Z"
